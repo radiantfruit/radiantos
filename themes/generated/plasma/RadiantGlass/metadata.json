@@ -1,0 +1,14 @@
+{
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "RADIANTFRUIT Engineering"
+      }
+    ],
+    "Description": "Radiant Glass translucent Plasma 6 desktop theme",
+    "Id": "RadiantGlass",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Radiant Glass",
+    "Version": "0.1.0"
+  }
+}

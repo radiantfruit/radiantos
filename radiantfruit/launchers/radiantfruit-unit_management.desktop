@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Unit Management
+Comment=Main/2nd unit locations, call times and crews (RADIANTFRUIT)
+Exec=radiant-app unit_management
+Icon=dept-production
+Terminal=false
+Categories=Office;AudioVideo;

@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Story
+Comment=Story arcs, beats and loglines (RADIANTFRUIT)
+Exec=radiant-app story
+Icon=dept-writing
+Terminal=false
+Categories=Office;Development;

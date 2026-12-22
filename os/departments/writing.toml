@@ -1,0 +1,12 @@
+[department]
+id = "writing"
+name = "Writing"
+accent = "#A78BFA"
+wallpaper = "radiant-slate-light"
+tiling_layout = "monocle"
+focus_mode = "deep-writing"
+dock_apps = ["org.kde.kate", "org.kde.okular", "org.kde.dolphin"]
+launcher_collection = "Writing"
+studio_widgets = ["projects", "schedules"]
+autostart_apps = ["org.kde.kate"]
+notification_filter = ["team_messages"]

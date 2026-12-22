@@ -1,0 +1,26 @@
+{
+  "id": "radiant-solar-cycle",
+  "name": "Radiant Solar Cycle",
+  "stages": [
+    {
+      "time": "06:00",
+      "wallpaper": "radiant-dawn-light"
+    },
+    {
+      "time": "10:00",
+      "wallpaper": "radiant-studio-light"
+    },
+    {
+      "time": "16:30",
+      "wallpaper": "radiant-amber-light"
+    },
+    {
+      "time": "19:00",
+      "wallpaper": "radiant-dawn-dark"
+    },
+    {
+      "time": "22:00",
+      "wallpaper": "radiant-cinema-dark"
+    }
+  ]
+}

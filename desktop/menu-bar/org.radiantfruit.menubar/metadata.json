@@ -1,0 +1,12 @@
+{
+  "KPlugin": {
+    "Authors": [{"Name": "RADIANTFRUIT Engineering"}],
+    "Category": "System",
+    "Description": "RADIANTOS top menu bar with system menu, active app title/menu slot, and quick-control toggles",
+    "Id": "org.radiantfruit.menubar",
+    "License": "GPL-3.0-or-later",
+    "Name": "RADIANTOS Menu Bar",
+    "Version": "0.1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

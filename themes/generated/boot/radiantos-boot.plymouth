@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=radiantos-boot
+Description=Two-stage RADIANTFRUIT© then RADIANTOS boot splash
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/radiantos-boot
+ScriptFile=/usr/share/plymouth/themes/radiantos-boot/radiantos-boot.script

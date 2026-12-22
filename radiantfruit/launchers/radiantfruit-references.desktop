@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=References
+Comment=Moodboards, palettes and visual references (RADIANTFRUIT)
+Exec=radiant-app references
+Icon=radiant-references
+Terminal=false
+Categories=Graphics;AudioVideo;

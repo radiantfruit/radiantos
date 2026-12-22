@@ -1,0 +1,52 @@
+/* Generated from design/tokens.json (dark) — Radiant Glass */
+@define-color theme_bg_color #0B0F19;
+@define-color theme_fg_color #F8FAFC;
+@define-color theme_base_color #131926;
+@define-color theme_text_color #F8FAFC;
+@define-color theme_selected_bg_color #F59E0B;
+@define-color theme_selected_fg_color #0B0F19;
+@define-color accent_color #F59E0B;
+@define-color accent_bg_color #F59E0B;
+@define-color accent_fg_color #0B0F19;
+@define-color window_bg_color #0B0F19;
+@define-color window_fg_color #F8FAFC;
+@define-color headerbar_bg_color rgba(19, 25, 38, 0.72);
+@define-color headerbar_fg_color #F8FAFC;
+@define-color popover_bg_color rgba(19, 25, 38, 0.72);
+@define-color popover_fg_color #F8FAFC;
+@define-color borders rgba(255, 255, 255, 0.14);
+
+window, dialog, messagedialog {
+  background-color: #0B0F19;
+  color: #F8FAFC;
+  border-radius: 16px;
+}
+
+headerbar, .titlebar {
+  background: rgba(19, 25, 38, 0.72);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+}
+
+popover > contents, menu, .context-menu {
+  background: rgba(11, 15, 25, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 14px;
+  padding: 6px;
+}
+
+button, entry, combobox, spinbutton {
+  border-radius: 10px;
+}
+
+button.suggested-action, button:checked {
+  background-color: #F59E0B;
+  color: #0B0F19;
+}
+
+scrollbar slider {
+  border-radius: 999px;
+  min-width: 6px;
+  min-height: 6px;
+}

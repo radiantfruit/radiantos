@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Screenplay
+Comment=Fountain screenplay editor and scene manager (RADIANTFRUIT)
+Exec=radiant-app screenplay
+Icon=dept-writing
+Terminal=false
+Categories=Office;AudioVideo;

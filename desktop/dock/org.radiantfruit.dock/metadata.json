@@ -1,0 +1,12 @@
+{
+  "KPlugin": {
+    "Authors": [{"Name": "RADIANTFRUIT Engineering"}],
+    "Category": "Windows and Tasks",
+    "Description": "RADIANTOS Radiant Glass floating dock with folder stacks and RADIANTFRUIT project shortcuts",
+    "Id": "org.radiantfruit.dock",
+    "License": "GPL-3.0-or-later",
+    "Name": "RADIANTOS Dock",
+    "Version": "0.1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

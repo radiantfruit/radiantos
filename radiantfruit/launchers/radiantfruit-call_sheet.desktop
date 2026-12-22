@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Call Sheet
+Comment=Shoot day schedules and call sheet diffs (RADIANTFRUIT)
+Exec=radiant-app call_sheet
+Icon=radiant-callsheet
+Terminal=false
+Categories=Office;AudioVideo;

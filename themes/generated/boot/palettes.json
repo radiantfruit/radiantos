@@ -1,0 +1,8 @@
+{
+  "plymouth_bg": "#0B0F19",
+  "plymouth_accent": "#F59E0B",
+  "plymouth_text": "#F8FAFC",
+  "grub_bg": "#0B0F19",
+  "grub_fg": "#F8FAFC",
+  "grub_highlight": "#F59E0B"
+}

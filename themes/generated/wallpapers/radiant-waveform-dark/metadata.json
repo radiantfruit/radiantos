@@ -1,0 +1,12 @@
+{
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "RADIANTFRUIT Engineering"
+      }
+    ],
+    "Id": "radiant-waveform-dark",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Radiant Waveform (Dark)"
+  }
+}

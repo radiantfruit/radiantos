@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Media Viewer
+Comment=Production media catalog, codecs and proxy status (RADIANTFRUIT)
+Exec=radiant-app media_viewer
+Icon=radiant-mediamanager
+Terminal=false
+Categories=AudioVideo;Video;

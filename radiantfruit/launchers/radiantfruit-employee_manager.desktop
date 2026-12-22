@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Employee Manager
+Comment=Crew roster, departments, presence and day rates (RADIANTFRUIT)
+Exec=radiant-app employee_manager
+Icon=system-users
+Terminal=false
+Categories=Office;System;

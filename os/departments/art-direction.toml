@@ -1,0 +1,12 @@
+[department]
+id = "art-direction"
+name = "Art Direction"
+accent = "#EAB308"
+wallpaper = "radiant-studio-light"
+tiling_layout = "bsp"
+focus_mode = "art-direction"
+dock_apps = ["org.kde.krita", "org.inkscape.Inkscape", "radiant-references", "org.kde.dolphin"]
+launcher_collection = "Design & Illustration"
+studio_widgets = ["projects", "tasks"]
+autostart_apps = ["radiant-references"]
+notification_filter = ["tasks", "approvals"]

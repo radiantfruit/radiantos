@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Editor Sheet
+Comment=Edit notes, timecode selects and reels (RADIANTFRUIT)
+Exec=radiant-app editor_sheet
+Icon=dept-editing
+Terminal=false
+Categories=AudioVideo;Video;

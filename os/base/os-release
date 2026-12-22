@@ -1,0 +1,12 @@
+NAME="RADIANTOS"
+VERSION="0.1 (M1)"
+ID=radiantos
+ID_LIKE=fedora
+VERSION_ID=45
+PRETTY_NAME="RADIANTOS 0.1 (Based on Fedora Linux 45)"
+ANSI_COLOR="0;38;2;245;158;11"
+HOME_URL="https://radiantos.org"
+SUPPORT_URL="https://radiantos.org/support"
+BUG_REPORT_URL="https://radiantos.org/issues"
+VARIANT="Filmmaker Workstation"
+VARIANT_ID=radiantos-workstation

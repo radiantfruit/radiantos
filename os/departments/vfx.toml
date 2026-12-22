@@ -1,0 +1,12 @@
+[department]
+id = "vfx"
+name = "VFX"
+accent = "#38BDF8"
+wallpaper = "radiant-prism-dark"
+tiling_layout = "bsp"
+focus_mode = "vfx"
+dock_apps = ["org.blender.Blender", "radiant-rendermonitor", "org.kde.dolphin", "mpv", "org.kde.konsole"]
+launcher_collection = "VFX & Compositing"
+studio_widgets = ["projects", "tasks", "render-queue"]
+autostart_apps = ["radiant-rendermonitor"]
+notification_filter = ["tasks", "approvals", "renders"]

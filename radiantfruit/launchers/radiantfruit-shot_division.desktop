@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Shot Division
+Comment=Scene to shot breakdown and framing (RADIANTFRUIT)
+Exec=radiant-app shot_division
+Icon=dept-cinematography
+Terminal=false
+Categories=AudioVideo;Video;

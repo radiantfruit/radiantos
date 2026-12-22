@@ -1,0 +1,12 @@
+[department]
+id = "sound"
+name = "Sound"
+accent = "#10B981"
+wallpaper = "radiant-waveform-dark"
+tiling_layout = "rows"
+focus_mode = "sound"
+dock_apps = ["org.ardour.Ardour", "org.kde.dolphin", "mpv", "org.kde.konsole"]
+launcher_collection = "Audio Production"
+studio_widgets = ["projects", "tasks"]
+autostart_apps = ["org.ardour.Ardour"]
+notification_filter = ["tasks", "approvals"]

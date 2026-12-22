@@ -1,0 +1,12 @@
+[department]
+id = "editing"
+name = "Editing"
+accent = "#F97316"
+wallpaper = "radiant-cinema-dark"
+tiling_layout = "master-stack"
+focus_mode = "editing"
+dock_apps = ["org.kde.kdenlive", "mpv", "org.kde.dolphin", "org.kde.kate"]
+launcher_collection = "Video Production"
+studio_widgets = ["projects", "tasks", "recent-activity"]
+autostart_apps = ["org.kde.kdenlive"]
+notification_filter = ["tasks", "approvals"]

@@ -1,0 +1,12 @@
+[department]
+id = "production"
+name = "Production"
+accent = "#14B8A6"
+wallpaper = "radiant-slate-light"
+tiling_layout = "columns"
+focus_mode = "production"
+dock_apps = ["radiant-studio-panel", "org.kde.dolphin", "org.kde.kate", "org.kde.okular"]
+launcher_collection = "Production"
+studio_widgets = ["projects", "employees", "schedules", "call-sheet", "approvals"]
+autostart_apps = []
+notification_filter = ["call_sheets", "tasks", "approvals", "announcements"]

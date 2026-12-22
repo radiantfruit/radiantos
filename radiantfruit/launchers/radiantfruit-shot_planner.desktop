@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Shot Planner
+Comment=Shot planning with camera/lens metadata and CSV export (RADIANTFRUIT)
+Exec=radiant-app shot_planner
+Icon=radiant-shotplanner
+Terminal=false
+Categories=AudioVideo;Graphics;

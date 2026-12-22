@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Finance Manager
+Comment=Production budgets, expenses and approvals (RADIANTFRUIT)
+Exec=radiant-app finance
+Icon=dept-production
+Terminal=false
+Categories=Office;Finance;

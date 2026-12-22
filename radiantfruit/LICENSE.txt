@@ -1,0 +1,5 @@
+RADIANTFRUIT Ecosystem Licensing Notice
+
+The components in `radiantfruit/` (including `radiantfruit/api`, `radiantfruit/daemon`, `radiantfruit/panel`, and `radiantfruit/apps`) are organized as a standalone module separable from the RADIANTOS operating system RPM packages (`radiantos-*`).
+
+Default repository license: GPL-3.0-or-later (subject to studio licensing updates by the copyright holder).

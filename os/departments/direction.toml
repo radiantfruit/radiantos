@@ -1,0 +1,12 @@
+[department]
+id = "direction"
+name = "Direction"
+accent = "#FB7185"
+wallpaper = "radiant-amber-dark"
+tiling_layout = "columns"
+focus_mode = "direction"
+dock_apps = ["radiant-shotplanner", "radiant-references", "org.kde.okular", "org.kde.kdenlive"]
+launcher_collection = "Direction"
+studio_widgets = ["projects", "employees", "call-sheet", "approvals"]
+autostart_apps = ["radiant-shotplanner"]
+notification_filter = ["approvals", "call_sheets", "team_messages"]

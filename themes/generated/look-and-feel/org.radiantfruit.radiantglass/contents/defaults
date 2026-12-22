@@ -1,0 +1,22 @@
+[kdeglobals][KDE]
+widgetStyle=kvantum-dark
+
+[kdeglobals][General]
+ColorScheme=RadiantGlassDark
+font=Inter,10,-1,5,400,0,0,0,0,0
+fixed=JetBrains Mono,10,-1,5,400,0,0,0,0,0
+
+[kdeglobals][Icons]
+Theme=Radiant
+
+[plasmarc][Theme]
+name=RadiantGlass
+
+[kwinrc][org.kde.kdecoration2]
+library=org.kde.kwin.aurorae
+theme=__aurorae__svg__RadiantGlass
+ButtonsOnLeft=XIA
+ButtonsOnRight=
+
+[Wallpaper]
+Image=radiant-dawn-dark

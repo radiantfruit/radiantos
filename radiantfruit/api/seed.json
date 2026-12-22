@@ -1,0 +1,65 @@
+{
+  "studio": {
+    "name": "RADIANTFRUIT Demo Studio",
+    "tagline": "Collaborative Filmmaking & VFX Pipeline"
+  },
+  "departments": [
+    {"id": "writing", "name": "Writing"},
+    {"id": "direction", "name": "Direction"},
+    {"id": "cinematography", "name": "Cinematography"},
+    {"id": "editing", "name": "Editing"},
+    {"id": "sound", "name": "Sound"},
+    {"id": "vfx", "name": "VFX"},
+    {"id": "animation", "name": "Animation"},
+    {"id": "art-direction", "name": "Art Direction"},
+    {"id": "production", "name": "Production"}
+  ],
+  "projects": [
+    {
+      "id": "proj-solar-drift",
+      "title": "Solar Drift",
+      "status": "Principal Photography",
+      "fps": 24,
+      "resolution": "4096x2160",
+      "root_path": "/srv/projects/solar-drift"
+    },
+    {
+      "id": "proj-glass-horizon",
+      "title": "Glass Horizon",
+      "status": "Post-Production & VFX",
+      "fps": 23.976,
+      "resolution": "3840x2160",
+      "root_path": "/srv/projects/glass-horizon"
+    }
+  ],
+  "employees": [
+    {"id": "emp-01", "name": "Aria Vance", "role": "Director", "department": "direction", "presence": "online"},
+    {"id": "emp-02", "name": "Marcus Chen", "role": "Director of Photography", "department": "cinematography", "presence": "on-set"},
+    {"id": "emp-03", "name": "Elena Rostova", "role": "Screenwriter", "department": "writing", "presence": "online"},
+    {"id": "emp-04", "name": "Devon Brooks", "role": "Lead Editor", "department": "editing", "presence": "busy"},
+    {"id": "emp-05", "name": "Sora Takahashi", "role": "Sound Designer", "department": "sound", "presence": "online"},
+    {"id": "emp-06", "name": "Liam O'Connor", "role": "VFX Supervisor", "department": "vfx", "presence": "online"},
+    {"id": "emp-07", "name": "Nadia Patel", "role": "LookDev & Compositor", "department": "vfx", "presence": "rendering"},
+    {"id": "emp-08", "name": "Mateo Silva", "role": "Lead Animator", "department": "animation", "presence": "online"},
+    {"id": "emp-09", "name": "Clara Lindqvist", "role": "Production Designer", "department": "art-direction", "presence": "away"},
+    {"id": "emp-10", "name": "Julian Mercer", "role": "Line Producer", "department": "production", "presence": "online"},
+    {"id": "emp-11", "name": "Zoe Alverez", "role": "1st AC", "department": "cinematography", "presence": "on-set"},
+    {"id": "emp-12", "name": "Noah Sterling", "role": "Foley Artist", "department": "sound", "presence": "offline"}
+  ],
+  "tasks": [
+    {"id": "tsk-101", "project_id": "proj-solar-drift", "department": "cinematography", "assignee_id": "emp-02", "title": "Pre-light Stage B Anamorphic Test", "status": "in_progress"},
+    {"id": "tsk-102", "project_id": "proj-glass-horizon", "department": "vfx", "assignee_id": "emp-06", "title": "Approve Shot 042 Volumetric Dust Comp", "status": "review"},
+    {"id": "tsk-103", "project_id": "proj-glass-horizon", "department": "sound", "assignee_id": "emp-05", "title": "5.1 Atmos Stem Export Reel 2", "status": "todo"}
+  ],
+  "call_sheets": [
+    {
+      "id": "cs-014",
+      "project_id": "proj-solar-drift",
+      "shoot_day": 14,
+      "date": "2026-12-20",
+      "general_call": "06:30",
+      "location": "Stage B / Desert Exterior Lot",
+      "changes": ["Call time shifted from 07:00 to 06:30 for golden-hour plate"]
+    }
+  ]
+}

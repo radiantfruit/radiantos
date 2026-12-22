@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Character Card
+Comment=Character bios, arcs and wardrobe notes (RADIANTFRUIT)
+Exec=radiant-app character_card
+Icon=dept-art-direction
+Terminal=false
+Categories=Office;Graphics;

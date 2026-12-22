@@ -1,0 +1,14 @@
+{
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "RADIANTFRUIT Engineering"
+      }
+    ],
+    "Description": "Rounded glass KWin window decoration (Aurorae)",
+    "Id": "RadiantGlass",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Radiant Glass",
+    "Version": "0.1.0"
+  }
+}

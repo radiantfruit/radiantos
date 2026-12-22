@@ -1,0 +1,6 @@
+# RADIANTOS GRUB2 theme snippet (generated from design/tokens.json)
+title-text: "RADIANTOS — Filmmaker Workstation"
+title-color: "#F8FAFC"
+desktop-color: "#0B0F19"
+selected-item-color: "#F59E0B"
+item-color: "#F8FAFC"

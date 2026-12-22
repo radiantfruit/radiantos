@@ -1,0 +1,12 @@
+[department]
+id = "cinematography"
+name = "Cinematography"
+accent = "#F59E0B"
+wallpaper = "radiant-dawn-dark"
+tiling_layout = "columns"
+focus_mode = "cinematography"
+dock_apps = ["radiant-shotplanner", "radiant-references", "radiant-camerasim", "org.kde.dolphin", "mpv"]
+launcher_collection = "Cinematography"
+studio_widgets = ["projects", "shot-divisions", "call-sheet"]
+autostart_apps = ["radiant-shotplanner"]
+notification_filter = ["call_sheets", "tasks", "approvals"]

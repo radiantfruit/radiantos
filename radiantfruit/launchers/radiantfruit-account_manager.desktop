@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Account Manager
+Comment=Studio accounts, roles and permissions (RADIANTFRUIT)
+Exec=radiant-app account_manager
+Icon=system-users
+Terminal=false
+Categories=System;Settings;

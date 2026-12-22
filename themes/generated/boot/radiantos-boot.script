@@ -1,0 +1,26 @@
+# RADIANTOS two-stage Plymouth boot splash (generated)
+# Stage 1: RADIANTFRUIT© reveal -> Stage 2: RADIANTOS + progress cue
+Window.SetBackgroundTopColor(0.043, 0.059, 0.098);
+Window.SetBackgroundBottomColor(0.075, 0.098, 0.149);
+
+stage1 = Image.Text("RADIANTFRUIT©", 0.97, 0.98, 0.99, 1, "Inter Bold 24");
+stage2 = Image.Text("RADIANTOS", 0.96, 0.62, 0.04, 1, "Inter Bold 30");
+sprite1 = Sprite(stage1);
+sprite2 = Sprite(stage2);
+sprite1.SetPosition(Window.GetWidth()/2 - stage1.GetWidth()/2, Window.GetHeight()/2 - 18, 10);
+sprite2.SetPosition(Window.GetWidth()/2 - stage2.GetWidth()/2, Window.GetHeight()/2 - 18, 10);
+sprite1.SetOpacity(1);
+sprite2.SetOpacity(0);
+
+ticks = 0;
+fun refresh_callback() {
+    ticks++;
+    if (ticks < 60) {
+        sprite1.SetOpacity(1);
+        sprite2.SetOpacity(0);
+    } else {
+        sprite1.SetOpacity(0);
+        sprite2.SetOpacity(1);
+    }
+}
+Plymouth.SetRefreshFunction(refresh_callback);

@@ -1,0 +1,12 @@
+[department]
+id = "animation"
+name = "Animation"
+accent = "#EC4899"
+wallpaper = "radiant-prism-dark"
+tiling_layout = "master-stack"
+focus_mode = "animation"
+dock_apps = ["org.blender.Blender", "org.kde.krita", "org.kde.dolphin", "mpv"]
+launcher_collection = "Animation & 3D"
+studio_widgets = ["projects", "tasks", "render-queue"]
+autostart_apps = ["org.blender.Blender"]
+notification_filter = ["tasks", "approvals"]

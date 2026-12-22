@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Production Inventory Management
+Comment=Camera, lens, grip and sound gear tracking (RADIANTFRUIT)
+Exec=radiant-app inventory
+Icon=dept-production
+Terminal=false
+Categories=Office;System;

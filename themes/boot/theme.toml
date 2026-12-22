@@ -1,0 +1,7 @@
+# RADIANTOS Boot Theme Generator Input (M7)
+# Emits Plymouth script and GRUB theme snippet from themes/generated/boot/palettes.json
+[theme]
+name = "radiantos-boot"
+stage1_title = "RADIANTFRUIT©"
+stage2_title = "RADIANTOS"
+subtitle = "Filmmaker Workstation"
