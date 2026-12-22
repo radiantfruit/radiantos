@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Lamina
+GenericName=Image Editor
+Comment=Layered raster image editing (ArtCraft PhotoCraft)
+Exec=photocraft %F
+Icon=krita
+Terminal=false
+Categories=Graphics;2DGraphics;RasterGraphics;

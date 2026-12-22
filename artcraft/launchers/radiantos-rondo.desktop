@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Rondo
+GenericName=Loop & Music Studio
+Comment=Loop creation and music production (ArtCraft LoopCraft)
+Exec=loopcraft %F
+Icon=dept-sound
+Terminal=false
+Categories=AudioVideo;Audio;Music;

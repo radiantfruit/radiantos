@@ -1,0 +1,105 @@
+# RADIANTOS ArtCraft Creative Suite Manifest (x86_64)
+# All repositories verified via git ls-remote and shallow-cloned on 2026-12-19.
+# License for all 9 upstream repositories: MIT OR Apache-2.0.
+arch: x86_64
+default_install: true
+build_toolchain: rust-cargo (edition 2024 / resolver 3)
+
+apps:
+  - name: Cadence
+    slug: cadence
+    upstream_repo: https://github.com/storytold/filmcraft.git
+    commit: 202fd7dbe1f40cdc6bba9f208e689f46ffd58259
+    version: "0.21.1"
+    binary: filmcraft
+    cli_binary: filmcraft-cli
+    category: "AudioVideo;Video;AudioVideoEditing;"
+    license: "MIT OR Apache-2.0"
+    type: application
+
+  - name: Ember
+    slug: ember
+    upstream_repo: https://github.com/storytold/effectcraft.git
+    commit: 8ed5132ff2c43371eb248f81b68306f33d8028ab
+    version: "0.26.0"
+    binary: effectcraft
+    cli_binary: effectcraft-cli
+    category: "Graphics;Video;AudioVideo;"
+    license: "MIT OR Apache-2.0"
+    type: application
+
+  - name: Lamina
+    slug: lamina
+    upstream_repo: https://github.com/storytold/photocraft.git
+    commit: 59ee935f3ff23ee86197309d3278fb73fdbcd849
+    version: "0.24.6"
+    binary: photocraft
+    cli_binary: photocraft-cli
+    category: "Graphics;2DGraphics;RasterGraphics;"
+    license: "MIT OR Apache-2.0"
+    type: application
+
+  - name: Helios
+    slug: helios
+    upstream_repo: https://github.com/storytold/lightcraft.git
+    commit: 2a81fce4af1fc573f9882e0143958163c3d8898e
+    version: "0.23.0"
+    binary: lightcraft
+    cli_binary: lightcraft-cli
+    category: "Graphics;Photography;"
+    license: "MIT OR Apache-2.0"
+    type: application
+
+  - name: Filigree
+    slug: filigree
+    upstream_repo: https://github.com/storytold/vectorcraft.git
+    commit: 7bc3951fb6a2b918cb9c91a9943678ae03039b7b
+    version: "0.25.3"
+    binary: vectorcraft
+    cli_binary: vectorcraft-cli
+    category: "Graphics;VectorGraphics;2DGraphics;"
+    license: "MIT OR Apache-2.0"
+    type: application
+
+  - name: Animato
+    slug: animato
+    upstream_repo: https://github.com/storytold/anicraft.git
+    commit: 08ab8e5a1a36079f50d9495d9c62e12885091be3
+    version: "0.1.0"
+    binary: anicraft
+    category: "Graphics;2DGraphics;AudioVideo;"
+    license: "MIT OR Apache-2.0"
+    type: application
+
+  - name: Sonora
+    slug: sonora
+    upstream_repo: https://github.com/storytold/soundcraft.git
+    commit: 66c48a5a9a1b9cde76df40a9943ab4ef10e64085
+    version: "0.21.0"
+    binary: soundcraft
+    cli_binary: soundcraft-cli
+    category: "AudioVideo;Audio;AudioVideoEditing;"
+    license: "MIT OR Apache-2.0"
+    type: application
+
+  - name: Lettera
+    slug: lettera
+    upstream_repo: https://github.com/storytold/craft-fonts.git
+    commit: 0a3de2629c4138c3afc0edba320e4cd3748d5300
+    version: "0.1.0"
+    asset_dir: fonts
+    font_files_verified: 82
+    category: "Fonts"
+    license: "MIT OR Apache-2.0"
+    type: fonts
+
+  - name: Rondo
+    slug: rondo
+    upstream_repo: https://github.com/storytold/loopcraft.git
+    commit: 05aad58a8444c2ebab34040d3ba48c9249339bc3
+    version: "unknown"
+    binary: loopcraft
+    cli_binary: loopcraft-cli
+    category: "AudioVideo;Audio;Music;"
+    license: "MIT OR Apache-2.0"
+    type: application

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Helios
+GenericName=Photo Grading & RAW Development
+Comment=Non-destructive photography workflow (ArtCraft LightCraft)
+Exec=lightcraft %F
+Icon=camera-photo
+Terminal=false
+Categories=Graphics;Photography;

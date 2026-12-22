@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Animato
+GenericName=2D Animation
+Comment=2D animation and timeline studio (ArtCraft AniCraft)
+Exec=anicraft %F
+Icon=dept-animation
+Terminal=false
+Categories=Graphics;2DGraphics;AudioVideo;

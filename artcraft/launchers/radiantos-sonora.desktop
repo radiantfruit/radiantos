@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Sonora
+GenericName=Audio Workstation
+Comment=Sound design and audio editing (ArtCraft SoundCraft)
+Exec=soundcraft %F
+Icon=ardour
+Terminal=false
+Categories=AudioVideo;Audio;AudioVideoEditing;

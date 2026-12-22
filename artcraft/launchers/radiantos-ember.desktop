@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Ember
+GenericName=VFX & Motion Graphics
+Comment=Visual effects and motion graphics (ArtCraft EffectCraft)
+Exec=effectcraft %F
+Icon=dept-vfx
+Terminal=false
+Categories=Graphics;Video;AudioVideo;

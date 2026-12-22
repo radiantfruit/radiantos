@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Filigree
+GenericName=Vector Illustration
+Comment=Vector graphics and illustration (ArtCraft VectorCraft)
+Exec=vectorcraft %F
+Icon=inkscape
+Terminal=false
+Categories=Graphics;VectorGraphics;2DGraphics;

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Cadence
+GenericName=Video Editor
+Comment=Video editing and filmmaking suite (ArtCraft FilmCraft)
+Exec=filmcraft %F
+Icon=kdenlive
+Terminal=false
+Categories=AudioVideo;Video;AudioVideoEditing;
